@@ -364,3 +364,9 @@
   *Zeng, Xiangyu and Yang, Yuandong and Zhang, Zhiqiu and Zhu, Yuhan and Li, Xinhao and Si, Qingyi and Yao, Dingyu and Ma, Changlian and Chen, Haoran and Chen, Xinyu and Shi, Yansong and Zhou, Junhao and Li, Yifei and Zhang, Jun and Qin, Chuanyu and Yang, Chenxu and Yu, Xinlei and Ouyang, Kun and Shao, Yuchen and Wei, Qianshan and Zhou, Changhai and Gao, Jun and Wang, Jiaqi and Wang, Limin.*
 
   [[Paper](https://arxiv.org/abs/2610.01762)] [[Code](https://github.com/MCG-NJU/OneStreamer)] ![](https://img.shields.io/badge/OneStreamer-blue) ![](https://img.shields.io/badge/Streaming_Video_Understanding-green) ![](https://img.shields.io/badge/Training_Based-brown) ![](https://img.shields.io/badge/Memory_Based-purple) ![](https://img.shields.io/badge/Caption_Memory-orange)
+
+- **[61] MemoryCard: Topic-Aware Multi-Modal Clue Compression for Long-Video Question Answering**, EMNLP 2026.
+
+  *Yang, Qing and Huang, Pengcheng and Li, Xinze and Liu, Zhenghao and Yan, Yukun and Gu, Yu and Yu, Ge and Li, Gang and Sun, Maosong.*
+
+  [[Paper](https://aclanthology.org/2026.emnlp-main.553/)] [[Code](https://github.com/NEUIR/MemoryCard)] ![](https://img.shields.io/badge/MemoryCard-blue) ![](https://img.shields.io/badge/Video_Understanding-green) ![](https://img.shields.io/badge/Long_Video_QA-green) ![](https://img.shields.io/badge/Training_Free-brown) ![](https://img.shields.io/badge/Memory_Based-purple) ![](https://img.shields.io/badge/Adaptive_Frame_Resolution-orange)
