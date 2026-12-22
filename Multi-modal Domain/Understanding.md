@@ -352,15 +352,27 @@
 
   [[Paper](https://arxiv.org/abs/2508.01548)] [[Code](https://github.com/HVision-NKU/GlimpsePrune)] ![](https://img.shields.io/badge/GlimpsePrune-blue) ![](https://img.shields.io/badgeVQA-green) ![](https://img.shields.io/badge/Training_Based-brown) ![](https://img.shields.io/badge/Attention_Based-purple) ![](https://img.shields.io/badge/Token_Pruning-orange)
 
+- **[59] OmniZip: Audio-Guided Dynamic Token Compression for Fast Omnimodal Large Language Models**, CVPR 2026.
+
+  *Keda Tao and Kele Shao and Bohan Yu and Weiqiang Wang and Jian Liu and Huan Wang.*
+
+  [[Paper](https://arxiv.org/abs/2511.14582)] [[Code](https://github.com/KD-TAO/OmniZip)] ![](https://img.shields.io/badge/OmniZip-blue) ![](https://img.shields.io/badge/Audio_Understanding-green) ![](https://img.shields.io/badge/VideoQA-green) ![](https://img.shields.io/badge/Training_Free-brown) ![](https://img.shields.io/badge/Audio_Guided-purple) ![](https://img.shields.io/badge/Token_Pruning-orange)
+
 ### 2026
-- **[59] VideoChat3: Fully Open Video MLLM for Efficient and Generalist Video Understanding**, arXiv 2026.
+- **[60] VideoChat3: Fully Open Video MLLM for Efficient and Generalist Video Understanding**, arXiv 2026.
 
   *Li, Xinhao and Zhu, Yuhan and Zeng, Xiangyu and Dong, Yuhao and Wu, Haoning and Zhang, Zhiqiu and Yang, Yuandong and Ma, Changlian and Zhang, Qingyu and Shi, Yansong and Chen, Xinyu and Chen, Haoran and Huang, Zizheng and Zhang, Jun and Ouyang, Kun and Sui, Lin and Yan, Ziang and Xu, Yicheng and Wang, Chenting and He, Yinan and Zhang, Hongjie and Wang, Yi and Qiao, Yu and Wang, Yali and Liu, Ziwei and Chen, Kai and Wang, Limin.*
 
   [[Paper](https://arxiv.org/abs/2607.14935)] [[Code](https://github.com/MCG-NJU/VideoChat3)] ![](https://img.shields.io/badge/VideoChat3-blue) ![](https://img.shields.io/badge/Video_Understanding-green) ![](https://img.shields.io/badge/Streaming_Video_Understanding-green) ![](https://img.shields.io/badge/Training_Based-brown) ![](https://img.shields.io/badge/Adaptive_Frame_Resolution-purple) ![](https://img.shields.io/badge/Spatiotemporal_Tokenization-orange)
 
-- **[60] OneStreamer: Unifying Perception, Memory, and Proactive Response in Streaming Video Interaction**, arXiv 2026.
+- **[61] OneStreamer: Unifying Perception, Memory, and Proactive Response in Streaming Video Interaction**, arXiv 2026.
 
   *Zeng, Xiangyu and Yang, Yuandong and Zhang, Zhiqiu and Zhu, Yuhan and Li, Xinhao and Si, Qingyi and Yao, Dingyu and Ma, Changlian and Chen, Haoran and Chen, Xinyu and Shi, Yansong and Zhou, Junhao and Li, Yifei and Zhang, Jun and Qin, Chuanyu and Yang, Chenxu and Yu, Xinlei and Ouyang, Kun and Shao, Yuchen and Wei, Qianshan and Zhou, Changhai and Gao, Jun and Wang, Jiaqi and Wang, Limin.*
 
   [[Paper](https://arxiv.org/abs/2610.01762)] [[Code](https://github.com/MCG-NJU/OneStreamer)] ![](https://img.shields.io/badge/OneStreamer-blue) ![](https://img.shields.io/badge/Streaming_Video_Understanding-green) ![](https://img.shields.io/badge/Training_Based-brown) ![](https://img.shields.io/badge/Memory_Based-purple) ![](https://img.shields.io/badge/Caption_Memory-orange)
+
+- **[62] OmniSIFT: Modality-Asymmetric Token Compression for Efficient Omni-modal Large Language Models**, ICML 2026.
+
+  *Yue Ding and Yiyan Ji and Jungang Li and Xuyang Liu and Xinlong Chen and Junfei Wu and Bozhou Li and Bohan Zeng and Yang Shi and Yushuo Guan and Yuanxing Zhang and Jiaheng Liu and Qiang Liu and Pengfei Wan and Liang Wang.*
+
+  [[Paper](https://proceedings.mlr.press/v306/ding26e.html)] [[Code](https://github.com/dingyue772/OmniSIFT)] ![](https://img.shields.io/badge/OmniSIFT-blue) ![](https://img.shields.io/badge/Audio_Understanding-green) ![](https://img.shields.io/badge/VideoQA-green) ![](https://img.shields.io/badge/Training_Based-brown) ![](https://img.shields.io/badge/Modality_Asymmetric-purple) ![](https://img.shields.io/badge/Token_Pruning-orange)
